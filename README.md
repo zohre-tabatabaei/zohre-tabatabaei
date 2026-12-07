@@ -28,7 +28,7 @@ I work under the name **Venzoh**: custom commerce platforms, from the storefront
 Online checkout, pay in four installments, in-store sales and a customer wallet, all on one inventory, with a twenty-section admin panel. Anyone can try the store and the admin panel with one click.
 Next.js · NestJS · GraphQL · Prisma · PostgreSQL · Stripe
 
-**[Live store](https://decofam.venzoh.com)** · **[Case study](https://venzoh.com/work/decofam)** · **[Read more](https://github.com/zohre-tabatabaei/decofam)**
+**[Case study](https://venzoh.com/work/decofam)** · **[Read more](https://github.com/zohre-tabatabaei/decofam)**
 
 **Nivox**, an eyewear store
 
@@ -37,7 +37,7 @@ Next.js · NestJS · GraphQL · Prisma · PostgreSQL · Stripe
 An eyewear store with collections, a journal, customer accounts and Stripe checkout.
 PHP · MySQL · JavaScript · Stripe
 
-**[Live store](https://venzoh.com/nivox/)** · **[Case study](https://venzoh.com/work/nivox)** · **[Read more](https://github.com/zohre-tabatabaei/nivox-showcase)**
+**[Case study](https://venzoh.com/work/nivox)** · **[Read more](https://github.com/zohre-tabatabaei/nivox-showcase)**
 
 More work and how each project was built: **[venzoh.com/work](https://venzoh.com/work)**
 
